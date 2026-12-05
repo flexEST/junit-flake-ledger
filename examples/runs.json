@@ -1,0 +1,5 @@
+[
+  {"id":"linux-1","revision":"abc123","file":"first.xml"},
+  {"id":"linux-1-retry","revision":"abc123","file":"retry.xml"},
+  {"id":"linux-2","revision":"def456","file":"next.xml"}
+]

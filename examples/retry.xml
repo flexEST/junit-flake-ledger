@@ -1,0 +1,5 @@
+<testsuite name="Checkout">
+  <testcase classname="Checkout" name="browser_payment"/>
+  <testcase classname="Checkout" name="tax_rounding"><failure message="expected 105"/></testcase>
+  <testcase classname="Checkout" name="receipt_pdf"><skipped/></testcase>
+</testsuite>

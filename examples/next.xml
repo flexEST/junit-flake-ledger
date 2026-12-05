@@ -1,0 +1,4 @@
+<testsuite name="Checkout">
+  <testcase classname="Checkout" name="browser_payment"/>
+  <testcase classname="Checkout" name="tax_rounding"/>
+</testsuite>
